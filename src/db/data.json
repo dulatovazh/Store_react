@@ -1,0 +1,8 @@
+{
+  "products": [
+    { "id": 1, "name": "Smartphone" },
+    { "id": 2, "name": "Laptop" },
+    { "id": 3, "name": "Headphones" },
+    { "id": 4, "name": "Camera" }
+  ]
+}
